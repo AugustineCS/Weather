@@ -1,0 +1,33 @@
+[2025-10-31T10:03:18.047+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-10-31T10:03:18.055+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: weather_etl_dag.transform_weather_data scheduled__2025-10-31T09:00:00+00:00 [queued]>
+[2025-10-31T10:03:18.059+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: weather_etl_dag.transform_weather_data scheduled__2025-10-31T09:00:00+00:00 [queued]>
+[2025-10-31T10:03:18.059+0000] {taskinstance.py:2865} INFO - Starting attempt 1 of 2
+[2025-10-31T10:03:18.081+0000] {taskinstance.py:2888} INFO - Executing <Task(BashOperator): transform_weather_data> on 2025-10-31 09:00:00+00:00
+[2025-10-31T10:03:18.087+0000] {standard_task_runner.py:72} INFO - Started process 7665 to run task
+[2025-10-31T10:03:18.090+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'weather_etl_dag', 'transform_weather_data', 'scheduled__2025-10-31T09:00:00+00:00', '--job-id', '150', '--raw', '--subdir', 'DAGS_FOLDER/weather_dag.py', '--cfg-path', '/tmp/tmp95ai8_7t']
+[2025-10-31T10:03:18.091+0000] {standard_task_runner.py:105} INFO - Job 150: Subtask transform_weather_data
+[2025-10-31T10:03:18.292+0000] {task_command.py:467} INFO - Running <TaskInstance: weather_etl_dag.transform_weather_data scheduled__2025-10-31T09:00:00+00:00 [running]> on host 1VBP0B3.chisquarelabs.loc
+[2025-10-31T10:03:18.356+0000] {taskinstance.py:3131} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='Augy' AIRFLOW_CTX_DAG_ID='weather_etl_dag' AIRFLOW_CTX_TASK_ID='transform_weather_data' AIRFLOW_CTX_EXECUTION_DATE='2025-10-31T09:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-10-31T09:00:00+00:00'
+[2025-10-31T10:03:18.356+0000] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-10-31T10:03:18.357+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-10-31T10:03:18.357+0000] {logging_mixin.py:190} INFO - Current task name:transform_weather_data state:running start_date:2025-10-31 10:03:18.055302+00:00
+[2025-10-31T10:03:18.357+0000] {logging_mixin.py:190} INFO - Dag name:weather_etl_dag and current dag run status:running
+[2025-10-31T10:03:18.357+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-10-31T10:03:18.358+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-10-31T10:03:18.358+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python3 /home/unix/airflow/Weather/transformation.py']
+[2025-10-31T10:03:18.367+0000] {subprocess.py:86} INFO - Output:
+[2025-10-31T10:03:18.918+0000] {subprocess.py:93} INFO - /home/unix/airflow/Weather/transformation.py:16: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+[2025-10-31T10:03:18.918+0000] {subprocess.py:93} INFO -   df = pd.read_sql("SELECT * FROM weather_data;", conn)
+[2025-10-31T10:03:19.013+0000] {subprocess.py:93} INFO -  Loaded 100 rows from weather_data
+[2025-10-31T10:03:19.014+0000] {subprocess.py:93} INFO - Successfully saved 100 rows to final_res!
+[2025-10-31T10:03:19.014+0000] {subprocess.py:93} INFO -  Connection closed.
+[2025-10-31T10:03:19.097+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2025-10-31T10:03:19.120+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-10-31T10:03:19.121+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=weather_etl_dag, task_id=transform_weather_data, run_id=scheduled__2025-10-31T09:00:00+00:00, execution_date=20251031T090000, start_date=20251031T100318, end_date=20251031T100319
+[2025-10-31T10:03:19.134+0000] {logging_mixin.py:190} INFO - Task instance in success state
+[2025-10-31T10:03:19.135+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2025-10-31T10:03:19.135+0000] {logging_mixin.py:190} INFO - Dag name:weather_etl_dag queued_at:2025-10-31 10:00:25.775813+00:00
+[2025-10-31T10:03:19.135+0000] {logging_mixin.py:190} INFO - Task hostname:1VBP0B3.chisquarelabs.loc operator:BashOperator
+[2025-10-31T10:03:19.159+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-10-31T10:03:19.267+0000] {taskinstance.py:3900} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-10-31T10:03:19.267+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

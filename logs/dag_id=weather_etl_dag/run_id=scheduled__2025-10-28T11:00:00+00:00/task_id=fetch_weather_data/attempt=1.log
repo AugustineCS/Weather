@@ -1,0 +1,122 @@
+[2025-10-28T11:59:48.644+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-10-28T11:59:48.657+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: weather_etl_dag.fetch_weather_data scheduled__2025-10-28T11:00:00+00:00 [queued]>
+[2025-10-28T11:59:48.661+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: weather_etl_dag.fetch_weather_data scheduled__2025-10-28T11:00:00+00:00 [queued]>
+[2025-10-28T11:59:48.661+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2025-10-28T11:59:48.683+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): fetch_weather_data> on 2025-10-28 11:00:00+00:00
+[2025-10-28T11:59:48.686+0000] {standard_task_runner.py:64} INFO - Started process 39028 to run task
+[2025-10-28T11:59:48.690+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'weather_etl_dag', 'fetch_weather_data', 'scheduled__2025-10-28T11:00:00+00:00', '--job-id', '35', '--raw', '--subdir', 'DAGS_FOLDER/weather_dag.py', '--cfg-path', '/tmp/tmphdn8ehh8']
+[2025-10-28T11:59:48.690+0000] {standard_task_runner.py:91} INFO - Job 35: Subtask fetch_weather_data
+[2025-10-28T11:59:48.730+0000] {task_command.py:426} INFO - Running <TaskInstance: weather_etl_dag.fetch_weather_data scheduled__2025-10-28T11:00:00+00:00 [running]> on host 1VBP0B3.chisquarelabs.loc
+[2025-10-28T11:59:48.792+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='Augy' AIRFLOW_CTX_DAG_ID='weather_etl_dag' AIRFLOW_CTX_TASK_ID='fetch_weather_data' AIRFLOW_CTX_EXECUTION_DATE='2025-10-28T11:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-10-28T11:00:00+00:00'
+[2025-10-28T11:59:48.793+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-10-28T11:59:48.793+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-10-28T11:59:48.794+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python3 /home/unix/airflow/Weather/fetch.py']
+[2025-10-28T11:59:48.799+0000] {subprocess.py:86} INFO - Output:
+[2025-10-28T12:02:23.645+0000] {subprocess.py:93} INFO - Cleared old data from weather_data table
+[2025-10-28T12:02:23.646+0000] {subprocess.py:93} INFO -  Stored data for New Delhi, India
+[2025-10-28T12:02:23.646+0000] {subprocess.py:93} INFO -  Stored data for Washington, USA
+[2025-10-28T12:02:23.646+0000] {subprocess.py:93} INFO -  Stored data for London, UK
+[2025-10-28T12:02:23.647+0000] {subprocess.py:93} INFO -  Stored data for Paris, France
+[2025-10-28T12:02:23.647+0000] {subprocess.py:93} INFO -  Stored data for Berlin, Germany
+[2025-10-28T12:02:23.647+0000] {subprocess.py:93} INFO -  Stored data for Tokyo, Japan
+[2025-10-28T12:02:23.647+0000] {subprocess.py:93} INFO -  Stored data for Beijing, China
+[2025-10-28T12:02:23.647+0000] {subprocess.py:93} INFO -  Stored data for Ottawa, Canada
+[2025-10-28T12:02:23.647+0000] {subprocess.py:93} INFO -  Stored data for Canberra, Australia
+[2025-10-28T12:02:23.647+0000] {subprocess.py:93} INFO -  Stored data for Moscow, Russia
+[2025-10-28T12:02:23.648+0000] {subprocess.py:93} INFO -  Stored data for Rome, Italy
+[2025-10-28T12:02:23.648+0000] {subprocess.py:93} INFO -  Stored data for Madrid, Spain
+[2025-10-28T12:02:23.648+0000] {subprocess.py:93} INFO -  Stored data for Seoul, South Korea
+[2025-10-28T12:02:23.648+0000] {subprocess.py:93} INFO -  Stored data for Bangkok, Thailand
+[2025-10-28T12:02:23.648+0000] {subprocess.py:93} INFO -  Stored data for Jakarta, Indonesia
+[2025-10-28T12:02:23.648+0000] {subprocess.py:93} INFO -  Stored data for Brasília, Brazil
+[2025-10-28T12:02:23.648+0000] {subprocess.py:93} INFO -  Stored data for Buenos Aires, Argentina
+[2025-10-28T12:02:23.648+0000] {subprocess.py:93} INFO -  Stored data for Mexico City, Mexico
+[2025-10-28T12:02:23.648+0000] {subprocess.py:93} INFO -  Stored data for Ankara, Turkey
+[2025-10-28T12:02:23.648+0000] {subprocess.py:93} INFO -  Stored data for Cairo, Egypt
+[2025-10-28T12:02:23.649+0000] {subprocess.py:93} INFO -  Stored data for Riyadh, Saudi Arabia
+[2025-10-28T12:02:23.649+0000] {subprocess.py:93} INFO -  Stored data for Abu Dhabi, UAE
+[2025-10-28T12:02:23.649+0000] {subprocess.py:93} INFO -  Stored data for Tehran, Iran
+[2025-10-28T12:02:23.649+0000] {subprocess.py:93} INFO -  Stored data for Baghdad, Iraq
+[2025-10-28T12:02:23.649+0000] {subprocess.py:93} INFO -  Stored data for Kabul, Afghanistan
+[2025-10-28T12:02:23.649+0000] {subprocess.py:93} INFO -  Stored data for Islamabad, Pakistan
+[2025-10-28T12:02:23.649+0000] {subprocess.py:93} INFO -  Stored data for Dhaka, Bangladesh
+[2025-10-28T12:02:23.649+0000] {subprocess.py:93} INFO -  Stored data for Kathmandu, Nepal
+[2025-10-28T12:02:23.649+0000] {subprocess.py:93} INFO -  Stored data for Colombo, Sri Lanka
+[2025-10-28T12:02:23.649+0000] {subprocess.py:93} INFO -  Stored data for Hanoi, Vietnam
+[2025-10-28T12:02:23.650+0000] {subprocess.py:93} INFO -  Stored data for Kuala Lumpur, Malaysia
+[2025-10-28T12:02:23.650+0000] {subprocess.py:93} INFO -  Stored data for Singapore
+[2025-10-28T12:02:23.650+0000] {subprocess.py:93} INFO -  Stored data for Wellington, New Zealand
+[2025-10-28T12:02:23.650+0000] {subprocess.py:93} INFO -  Stored data for Pretoria, South Africa
+[2025-10-28T12:02:23.650+0000] {subprocess.py:93} INFO -  Stored data for Nairobi, Kenya
+[2025-10-28T12:02:23.650+0000] {subprocess.py:93} INFO -  Stored data for Addis Ababa, Ethiopia
+[2025-10-28T12:02:23.650+0000] {subprocess.py:93} INFO -  Stored data for Accra, Ghana
+[2025-10-28T12:02:23.650+0000] {subprocess.py:93} INFO -  Stored data for Lagos, Nigeria
+[2025-10-28T12:02:23.650+0000] {subprocess.py:93} INFO -  Stored data for Algiers, Algeria
+[2025-10-28T12:02:23.650+0000] {subprocess.py:93} INFO -  Stored data for Casablanca, Morocco
+[2025-10-28T12:02:23.650+0000] {subprocess.py:93} INFO -  Stored data for Khartoum, Sudan
+[2025-10-28T12:02:23.650+0000] {subprocess.py:93} INFO -  Stored data for Tunis, Tunisia
+[2025-10-28T12:02:23.651+0000] {subprocess.py:93} INFO -  Stored data for Tripoli, Libya
+[2025-10-28T12:02:23.651+0000] {subprocess.py:93} INFO -  Stored data for Doha, Qatar
+[2025-10-28T12:02:23.651+0000] {subprocess.py:93} INFO -  Stored data for Kuwait City, Kuwait
+[2025-10-28T12:02:23.651+0000] {subprocess.py:93} INFO -  Stored data for Manama, Bahrain
+[2025-10-28T12:02:23.651+0000] {subprocess.py:93} INFO -  Stored data for Muscat, Oman
+[2025-10-28T12:02:23.651+0000] {subprocess.py:93} INFO -  Stored data for Amman, Jordan
+[2025-10-28T12:02:23.651+0000] {subprocess.py:93} INFO -  Stored data for Beirut, Lebanon
+[2025-10-28T12:02:23.651+0000] {subprocess.py:93} INFO -  Stored data for Jerusalem, Israel
+[2025-10-28T12:02:23.651+0000] {subprocess.py:93} INFO -  Stored data for Oslo, Norway
+[2025-10-28T12:02:23.651+0000] {subprocess.py:93} INFO -  Stored data for Stockholm, Sweden
+[2025-10-28T12:02:23.651+0000] {subprocess.py:93} INFO -  Stored data for Helsinki, Finland
+[2025-10-28T12:02:23.651+0000] {subprocess.py:93} INFO -  Stored data for Copenhagen, Denmark
+[2025-10-28T12:02:23.651+0000] {subprocess.py:93} INFO -  Stored data for Dublin, Ireland
+[2025-10-28T12:02:23.651+0000] {subprocess.py:93} INFO -  Stored data for Reykjavik, Iceland
+[2025-10-28T12:02:23.651+0000] {subprocess.py:93} INFO -  Stored data for Warsaw, Poland
+[2025-10-28T12:02:23.652+0000] {subprocess.py:93} INFO -  Stored data for Prague, Czech Republic
+[2025-10-28T12:02:23.652+0000] {subprocess.py:93} INFO -  Stored data for Vienna, Austria
+[2025-10-28T12:02:23.652+0000] {subprocess.py:93} INFO -  Stored data for Budapest, Hungary
+[2025-10-28T12:02:23.652+0000] {subprocess.py:93} INFO -  Stored data for Brussels, Belgium
+[2025-10-28T12:02:23.652+0000] {subprocess.py:93} INFO -  Stored data for Amsterdam, Netherlands
+[2025-10-28T12:02:23.652+0000] {subprocess.py:93} INFO -  Stored data for Lisbon, Portugal
+[2025-10-28T12:02:23.652+0000] {subprocess.py:93} INFO -  Stored data for Bern, Switzerland
+[2025-10-28T12:02:23.652+0000] {subprocess.py:93} INFO -  Stored data for Luxembourg City, Luxembourg
+[2025-10-28T12:02:23.652+0000] {subprocess.py:93} INFO -  Stored data for Athens, Greece
+[2025-10-28T12:02:23.652+0000] {subprocess.py:93} INFO -  Stored data for Bucharest, Romania
+[2025-10-28T12:02:23.652+0000] {subprocess.py:93} INFO -  Stored data for Sofia, Bulgaria
+[2025-10-28T12:02:23.652+0000] {subprocess.py:93} INFO -  Stored data for Belgrade, Serbia
+[2025-10-28T12:02:23.652+0000] {subprocess.py:93} INFO -  Stored data for Zagreb, Croatia
+[2025-10-28T12:02:23.652+0000] {subprocess.py:93} INFO -  Stored data for Sarajevo, Bosnia and Herzegovina
+[2025-10-28T12:02:23.652+0000] {subprocess.py:93} INFO -  Stored data for Skopje, North Macedonia
+[2025-10-28T12:02:23.652+0000] {subprocess.py:93} INFO -  Stored data for Podgorica, Montenegro
+[2025-10-28T12:02:23.652+0000] {subprocess.py:93} INFO -  Stored data for Tirana, Albania
+[2025-10-28T12:02:23.652+0000] {subprocess.py:93} INFO -  Stored data for Ljubljana, Slovenia
+[2025-10-28T12:02:23.652+0000] {subprocess.py:93} INFO -  Stored data for Warsaw, Poland
+[2025-10-28T12:02:23.653+0000] {subprocess.py:93} INFO -  Stored data for Tallinn, Estonia
+[2025-10-28T12:02:23.653+0000] {subprocess.py:93} INFO -  Stored data for Riga, Latvia
+[2025-10-28T12:02:23.653+0000] {subprocess.py:93} INFO -  Stored data for Vilnius, Lithuania
+[2025-10-28T12:02:23.653+0000] {subprocess.py:93} INFO -  Stored data for Minsk, Belarus
+[2025-10-28T12:02:23.653+0000] {subprocess.py:93} INFO -  Stored data for Kyiv, Ukraine
+[2025-10-28T12:02:23.653+0000] {subprocess.py:93} INFO -  Stored data for Chisinau, Moldova
+[2025-10-28T12:02:23.653+0000] {subprocess.py:93} INFO -  Stored data for Tbilisi, Georgia
+[2025-10-28T12:02:23.653+0000] {subprocess.py:93} INFO -  Stored data for Yerevan, Armenia
+[2025-10-28T12:02:23.653+0000] {subprocess.py:93} INFO -  Stored data for Baku, Azerbaijan
+[2025-10-28T12:02:23.653+0000] {subprocess.py:93} INFO -  Stored data for Nur-Sultan, Kazakhstan
+[2025-10-28T12:02:23.653+0000] {subprocess.py:93} INFO -  Stored data for Tashkent, Uzbekistan
+[2025-10-28T12:02:23.653+0000] {subprocess.py:93} INFO -  Stored data for Bishkek, Kyrgyzstan
+[2025-10-28T12:02:23.653+0000] {subprocess.py:93} INFO -  Stored data for Dushanbe, Tajikistan
+[2025-10-28T12:02:23.653+0000] {subprocess.py:93} INFO -  Stored data for Ashgabat, Turkmenistan
+[2025-10-28T12:02:23.653+0000] {subprocess.py:93} INFO -  Stored data for Havana, Cuba
+[2025-10-28T12:02:23.653+0000] {subprocess.py:93} INFO -  Stored data for Santo Domingo, Dominican Republic
+[2025-10-28T12:02:23.653+0000] {subprocess.py:93} INFO -  Stored data for San Juan, Puerto Rico
+[2025-10-28T12:02:23.654+0000] {subprocess.py:93} INFO -  Stored data for Caracas, Venezuela
+[2025-10-28T12:02:23.654+0000] {subprocess.py:93} INFO -  Stored data for Lima, Peru
+[2025-10-28T12:02:23.654+0000] {subprocess.py:93} INFO -  Stored data for Quito, Ecuador
+[2025-10-28T12:02:23.654+0000] {subprocess.py:93} INFO -  Stored data for La Paz, Bolivia
+[2025-10-28T12:02:23.654+0000] {subprocess.py:93} INFO -  Stored data for Santiago, Chile
+[2025-10-28T12:02:23.654+0000] {subprocess.py:93} INFO -  Stored data for Montevideo, Uruguay
+[2025-10-28T12:02:23.654+0000] {subprocess.py:93} INFO -  Stored data for Asunción, Paraguay
+[2025-10-28T12:02:23.654+0000] {subprocess.py:93} INFO -  All data stored successfully!
+[2025-10-28T12:02:23.664+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2025-10-28T12:02:23.665+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-10-28T12:02:23.687+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=weather_etl_dag, task_id=fetch_weather_data, run_id=scheduled__2025-10-28T11:00:00+00:00, execution_date=20251028T110000, start_date=20251028T115948, end_date=20251028T120223
+[2025-10-28T12:02:23.710+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2025-10-28T12:02:23.719+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-10-28T12:02:23.731+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

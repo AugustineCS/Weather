@@ -1,0 +1,224 @@
+[2025-10-28T11:39:01.895+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-10-28T11:39:01.908+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: weather_etl_dag.fetch_weather_data manual__2025-10-28T11:38:59.304516+00:00 [queued]>
+[2025-10-28T11:39:01.911+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: weather_etl_dag.fetch_weather_data manual__2025-10-28T11:38:59.304516+00:00 [queued]>
+[2025-10-28T11:39:01.911+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2025-10-28T11:39:01.927+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): fetch_weather_data> on 2025-10-28 11:38:59.304516+00:00
+[2025-10-28T11:39:01.929+0000] {standard_task_runner.py:64} INFO - Started process 37198 to run task
+[2025-10-28T11:39:01.932+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'weather_etl_dag', 'fetch_weather_data', 'manual__2025-10-28T11:38:59.304516+00:00', '--job-id', '32', '--raw', '--subdir', 'DAGS_FOLDER/weather_dag.py', '--cfg-path', '/tmp/tmplpugy1ux']
+[2025-10-28T11:39:01.932+0000] {standard_task_runner.py:91} INFO - Job 32: Subtask fetch_weather_data
+[2025-10-28T11:39:01.971+0000] {task_command.py:426} INFO - Running <TaskInstance: weather_etl_dag.fetch_weather_data manual__2025-10-28T11:38:59.304516+00:00 [running]> on host 1VBP0B3.chisquarelabs.loc
+[2025-10-28T11:39:02.030+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='Augy' AIRFLOW_CTX_DAG_ID='weather_etl_dag' AIRFLOW_CTX_TASK_ID='fetch_weather_data' AIRFLOW_CTX_EXECUTION_DATE='2025-10-28T11:38:59.304516+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-10-28T11:38:59.304516+00:00'
+[2025-10-28T11:39:02.031+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-10-28T11:39:02.032+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-10-28T11:39:02.032+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python3 /home/unix/airflow/Weather/fetch.py']
+[2025-10-28T11:39:02.037+0000] {subprocess.py:86} INFO - Output:
+[2025-10-28T11:39:36.849+0000] {subprocess.py:93} INFO - Cleared old data from weather_data table
+[2025-10-28T11:39:36.850+0000] {subprocess.py:93} INFO -  Error for New Delhi, India: column "condition" of relation "weather_data" does not exist
+[2025-10-28T11:39:36.851+0000] {subprocess.py:93} INFO - LINE 3: ...            city, region, country, temperature_c, condition,...
+[2025-10-28T11:39:36.851+0000] {subprocess.py:93} INFO -                                                              ^
+[2025-10-28T11:39:36.851+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.852+0000] {subprocess.py:93} INFO -  Error for Washington, USA: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.852+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.852+0000] {subprocess.py:93} INFO -  Error for London, UK: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.852+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.852+0000] {subprocess.py:93} INFO -  Error for Paris, France: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.853+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.853+0000] {subprocess.py:93} INFO -  Error for Berlin, Germany: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.853+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.853+0000] {subprocess.py:93} INFO -  Error for Tokyo, Japan: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.853+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.853+0000] {subprocess.py:93} INFO -  Error for Beijing, China: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.854+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.854+0000] {subprocess.py:93} INFO -  Error for Ottawa, Canada: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.854+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.854+0000] {subprocess.py:93} INFO -  Error for Canberra, Australia: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.854+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.854+0000] {subprocess.py:93} INFO -  Error for Moscow, Russia: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.854+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.854+0000] {subprocess.py:93} INFO -  Error for Rome, Italy: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.854+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.854+0000] {subprocess.py:93} INFO -  Error for Madrid, Spain: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.854+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.854+0000] {subprocess.py:93} INFO -  Error for Seoul, South Korea: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.855+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.855+0000] {subprocess.py:93} INFO -  Error for Bangkok, Thailand: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.855+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.855+0000] {subprocess.py:93} INFO -  Error for Jakarta, Indonesia: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.855+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.855+0000] {subprocess.py:93} INFO -  Error for Brasília, Brazil: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.855+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.855+0000] {subprocess.py:93} INFO -  Error for Buenos Aires, Argentina: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.855+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.855+0000] {subprocess.py:93} INFO -  Error for Mexico City, Mexico: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.855+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.855+0000] {subprocess.py:93} INFO -  Error for Ankara, Turkey: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.855+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.855+0000] {subprocess.py:93} INFO -  Error for Cairo, Egypt: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.856+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.856+0000] {subprocess.py:93} INFO -  Error for Riyadh, Saudi Arabia: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.856+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.856+0000] {subprocess.py:93} INFO -  Error for Abu Dhabi, UAE: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.856+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.856+0000] {subprocess.py:93} INFO -  Error for Tehran, Iran: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.856+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.856+0000] {subprocess.py:93} INFO -  Error for Baghdad, Iraq: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.856+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.856+0000] {subprocess.py:93} INFO -  Error for Kabul, Afghanistan: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.856+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.856+0000] {subprocess.py:93} INFO -  Error for Islamabad, Pakistan: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.856+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.856+0000] {subprocess.py:93} INFO -  Error for Dhaka, Bangladesh: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.856+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.856+0000] {subprocess.py:93} INFO -  Error for Kathmandu, Nepal: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.856+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.856+0000] {subprocess.py:93} INFO -  Error for Colombo, Sri Lanka: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.857+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.857+0000] {subprocess.py:93} INFO -  Error for Hanoi, Vietnam: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.857+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.857+0000] {subprocess.py:93} INFO -  Error for Kuala Lumpur, Malaysia: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.857+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.857+0000] {subprocess.py:93} INFO -  Error for Singapore: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.857+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.857+0000] {subprocess.py:93} INFO -  Error for Wellington, New Zealand: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.857+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.857+0000] {subprocess.py:93} INFO -  Error for Pretoria, South Africa: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.857+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.857+0000] {subprocess.py:93} INFO -  Error for Nairobi, Kenya: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.857+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.857+0000] {subprocess.py:93} INFO -  Error for Addis Ababa, Ethiopia: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.857+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.857+0000] {subprocess.py:93} INFO -  Error for Accra, Ghana: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.857+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.857+0000] {subprocess.py:93} INFO -  Error for Lagos, Nigeria: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.857+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.857+0000] {subprocess.py:93} INFO -  Error for Algiers, Algeria: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.858+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.858+0000] {subprocess.py:93} INFO -  Error for Casablanca, Morocco: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.858+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.858+0000] {subprocess.py:93} INFO -  Error for Khartoum, Sudan: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.858+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.858+0000] {subprocess.py:93} INFO -  Error for Tunis, Tunisia: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.858+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.858+0000] {subprocess.py:93} INFO -  Error for Tripoli, Libya: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.858+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.858+0000] {subprocess.py:93} INFO -  Error for Doha, Qatar: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.858+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.858+0000] {subprocess.py:93} INFO -  Error for Kuwait City, Kuwait: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.858+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.858+0000] {subprocess.py:93} INFO -  Error for Manama, Bahrain: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.858+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.858+0000] {subprocess.py:93} INFO -  Error for Muscat, Oman: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.858+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.858+0000] {subprocess.py:93} INFO -  Error for Amman, Jordan: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.859+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.859+0000] {subprocess.py:93} INFO -  Error for Beirut, Lebanon: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.859+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.859+0000] {subprocess.py:93} INFO -  Error for Jerusalem, Israel: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.859+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.859+0000] {subprocess.py:93} INFO -  Error for Oslo, Norway: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.859+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.859+0000] {subprocess.py:93} INFO -  Error for Stockholm, Sweden: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.859+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.859+0000] {subprocess.py:93} INFO -  Error for Helsinki, Finland: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.859+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.859+0000] {subprocess.py:93} INFO -  Error for Copenhagen, Denmark: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.859+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.859+0000] {subprocess.py:93} INFO -  Error for Dublin, Ireland: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.859+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.859+0000] {subprocess.py:93} INFO -  Error for Reykjavik, Iceland: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.859+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.859+0000] {subprocess.py:93} INFO -  Error for Warsaw, Poland: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.860+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.860+0000] {subprocess.py:93} INFO -  Error for Prague, Czech Republic: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.860+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.860+0000] {subprocess.py:93} INFO -  Error for Vienna, Austria: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.860+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.860+0000] {subprocess.py:93} INFO -  Error for Budapest, Hungary: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.860+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.860+0000] {subprocess.py:93} INFO -  Error for Brussels, Belgium: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.860+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.860+0000] {subprocess.py:93} INFO -  Error for Amsterdam, Netherlands: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.860+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.860+0000] {subprocess.py:93} INFO -  Error for Lisbon, Portugal: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.860+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.860+0000] {subprocess.py:93} INFO -  Error for Bern, Switzerland: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.860+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.860+0000] {subprocess.py:93} INFO -  Error for Luxembourg City, Luxembourg: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.860+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.860+0000] {subprocess.py:93} INFO -  Error for Athens, Greece: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.860+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.860+0000] {subprocess.py:93} INFO -  Error for Bucharest, Romania: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.861+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.861+0000] {subprocess.py:93} INFO -  Error for Sofia, Bulgaria: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.861+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.861+0000] {subprocess.py:93} INFO -  Error for Belgrade, Serbia: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.861+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.861+0000] {subprocess.py:93} INFO -  Error for Zagreb, Croatia: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.861+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.861+0000] {subprocess.py:93} INFO -  Error for Sarajevo, Bosnia and Herzegovina: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.861+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:36.861+0000] {subprocess.py:93} INFO -  Error for Skopje, North Macedonia: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:36.861+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.574+0000] {subprocess.py:93} INFO -  Error for Podgorica, Montenegro: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.574+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.574+0000] {subprocess.py:93} INFO -  Error for Tirana, Albania: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.574+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.574+0000] {subprocess.py:93} INFO -  Error for Ljubljana, Slovenia: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.575+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.575+0000] {subprocess.py:93} INFO -  Error for Warsaw, Poland: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.575+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.575+0000] {subprocess.py:93} INFO -  Error for Tallinn, Estonia: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.575+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.575+0000] {subprocess.py:93} INFO -  Error for Riga, Latvia: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.575+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.575+0000] {subprocess.py:93} INFO -  Error for Vilnius, Lithuania: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.575+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.575+0000] {subprocess.py:93} INFO -  Error for Minsk, Belarus: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.575+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.575+0000] {subprocess.py:93} INFO -  Error for Kyiv, Ukraine: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.575+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.575+0000] {subprocess.py:93} INFO -  Error for Chisinau, Moldova: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.575+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.575+0000] {subprocess.py:93} INFO -  Error for Tbilisi, Georgia: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.575+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.575+0000] {subprocess.py:93} INFO -  Error for Yerevan, Armenia: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.576+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.576+0000] {subprocess.py:93} INFO -  Error for Baku, Azerbaijan: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.576+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.576+0000] {subprocess.py:93} INFO -  Error for Nur-Sultan, Kazakhstan: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.576+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.576+0000] {subprocess.py:93} INFO -  Error for Tashkent, Uzbekistan: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.576+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.576+0000] {subprocess.py:93} INFO -  Error for Bishkek, Kyrgyzstan: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.576+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.576+0000] {subprocess.py:93} INFO -  Error for Dushanbe, Tajikistan: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.576+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.576+0000] {subprocess.py:93} INFO -  Error for Ashgabat, Turkmenistan: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.576+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.576+0000] {subprocess.py:93} INFO -  Error for Havana, Cuba: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.576+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.576+0000] {subprocess.py:93} INFO -  Error for Santo Domingo, Dominican Republic: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.576+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.577+0000] {subprocess.py:93} INFO -  Error for San Juan, Puerto Rico: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.577+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.577+0000] {subprocess.py:93} INFO -  Error for Caracas, Venezuela: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.577+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.577+0000] {subprocess.py:93} INFO -  Error for Lima, Peru: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.577+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.577+0000] {subprocess.py:93} INFO -  Error for Quito, Ecuador: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.577+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.577+0000] {subprocess.py:93} INFO -  Error for La Paz, Bolivia: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.577+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.577+0000] {subprocess.py:93} INFO -  Error for Santiago, Chile: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.577+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.577+0000] {subprocess.py:93} INFO -  Error for Montevideo, Uruguay: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.577+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.577+0000] {subprocess.py:93} INFO -  Error for Asunción, Paraguay: current transaction is aborted, commands ignored until end of transaction block
+[2025-10-28T11:39:47.577+0000] {subprocess.py:93} INFO - 
+[2025-10-28T11:39:47.577+0000] {subprocess.py:93} INFO -  All data stored successfully!
+[2025-10-28T11:39:47.593+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2025-10-28T11:39:47.593+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-10-28T11:39:47.614+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=weather_etl_dag, task_id=fetch_weather_data, run_id=manual__2025-10-28T11:38:59.304516+00:00, execution_date=20251028T113859, start_date=20251028T113901, end_date=20251028T113947
+[2025-10-28T11:39:47.665+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2025-10-28T11:39:47.673+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-10-28T11:39:47.688+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
